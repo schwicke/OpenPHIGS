@@ -204,6 +204,7 @@ int main(int argc, char *argv[])
 
    popen_ws(0, NULL, PWST_OUTPUT_TRUE_DB);
    pset_colr_model(0, PMODEL_RGBA);
+   pxset_color_map(0);
    vp.x_min = VP_X0;
    vp.x_max = VP_X1;
    vp.y_min = VP_Y0;
@@ -250,7 +251,6 @@ int main(int argc, char *argv[])
    col_rep.rgba.alpha = 0.2;
    pset_colr_rep(0, 4, &col_rep);
    pset_disp_upd_st(0, PDEFER_BNIL, PMODE_UQUM);
-   pxset_color_map(0);
 
    ppost_struct(0, 1, 0);
 #ifdef DEBUG
